@@ -85,7 +85,7 @@ window.config = {
       namespace: '@ohif/extension-default.dataSourcesModule.dicomweb',
       sourceName: 'ohif',
       configuration: {
-        friendlyName: 'AWS S3 Static wado server',
+        friendlyName: 'OHIFViewer',
         name: 'aws',
         wadoUriRoot: 'https://webviz.xyz:8443/dcm4chee-arc/aets/CENTRAL/wado',
         qidoRoot: 'https://webviz.xyz:8443/dcm4chee-arc/aets/CENTRAL/rs',
